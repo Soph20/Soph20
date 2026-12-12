@@ -24,8 +24,6 @@ Inspired by neuroscience, xkg is driven by a fundamental research question:
 
 **Knowledge that compounds through application, not accumulation.**
 
-Capture and MCP access are available today. Context-triggered recall, the knowledge graph, and verification features are in development.
-
 [Try it](https://xkg.xmu.sh) · [Code](https://github.com/xmu-labs/xkg) · [Get started](https://github.com/xmu-labs/xkg#get-started) · [Connect your tools](https://github.com/xmu-labs/xkg/blob/main/docs/connect.md)
 
 ### xmu — in development
