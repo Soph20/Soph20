@@ -16,9 +16,9 @@ I work across product and engineering: I define problems, design systems, direct
 
 We acquire far more information than we apply, often forgetting what we've learned precisely when it could be useful.
 
-xkg aims to solve this by automatically bringing relevant, source-backed knowledge into the work humans and AI agents do, without requiring them to remember what to search for. It is model-, agent-, and tool-agnostic by design.
+xkg aims to solve this by automatically bringing relevant, source-backed knowledge into the work humans and AI agents do, without requiring them to remember what to search for. 
 
-Inspired by neuroscience, xkg is driven by a fundamental research question:
+xkg is driven by a fundamental research question:
 
 *How can we design systems that increase the probability of acquired knowledge being applied at the right moment, across human and artificial intelligence?*
 
