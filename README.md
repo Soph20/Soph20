@@ -10,11 +10,19 @@ I work across product and engineering: I define problems, design systems, direct
 
 ### xkg
 
-**xkg connects human knowledge to the work AI agents do.**
+**A knowledge engine for people working with AI.**
 
-The goal is to give agents the relevant, verified knowledge for the task at hand—with sources, connections, and a history of what changed. You own the knowledge in your GitHub repo and choose the AI provider.
+We acquire far more information than we apply, often forgetting what we've learned precisely when it could be useful.
 
-Capture and MCP access are available today. The knowledge graph and verification features are in development.
+xkg aims to solve this by automatically bringing relevant, source-backed knowledge into the work humans and AI agents do, without requiring them to remember what to search for. It is model-, agent-, and tool-agnostic by design.
+
+Inspired by neuroscience, xkg is driven by a fundamental research question:
+
+*How can we design systems that increase the probability of acquired knowledge being applied at the right moment, across human and artificial intelligence?*
+
+**Knowledge that compounds through application, not accumulation.**
+
+Capture and MCP access are available today. Context-triggered recall, the knowledge graph, and verification features are in development.
 
 [Try it](https://xkg.xmu.sh) · [Code](https://github.com/xmu-labs/xkg) · [Get started](https://github.com/xmu-labs/xkg#get-started) · [Connect your tools](https://github.com/xmu-labs/xkg/blob/main/docs/connect.md)
 
