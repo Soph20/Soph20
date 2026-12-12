@@ -7,7 +7,7 @@ I work across product and engineering: I define problems, design systems, direct
 ## What I'm building
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/xmu-labs/xkg/main/public/brand/xkg-icon-dark.png" alt="xkg logo" width="64" />
+  <img src="assets/logos/xkg-rounded.svg" alt="xkg logo" width="64" height="64" />
 </p>
 
 ### xkg
@@ -35,7 +35,7 @@ Capture and MCP access are available today. Context-triggered recall, the knowle
 The goal is shared engineering work across the agents, tools, models, and workflows teams already use. People and agents can collaborate on the same task, follow progress, redirect the work, and hand it off—with common rules for permissions, spending, and review.
 
 <p align="center">
-  <img src="assets/logos/holipet.png" alt="HoliPet logo" width="64" />
+  <img src="assets/logos/holipet-rounded.svg" alt="HoliPet logo" width="64" height="64" />
 </p>
 
 ### HoliPet
