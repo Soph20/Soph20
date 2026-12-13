@@ -1,49 +1,54 @@
 # Hi, I'm Soph
 
-**I build the systems that let people and AI agents do real engineering work together: governed, shared, and informed by what the team already knows.**
+**I build AI systems that know when to speak and when to stay silent.**
 
-I work end to end. I frame the problem, design the architecture and its contracts, direct AI agents to build it, review the code, and hold the result to evidence.
-
-## What I'm building
-
-Three projects, one system. Each answers a different question about humans and agents working together.
-
-```mermaid
-flowchart LR
-    K["<b>xkg</b><br/>What does the team know?<br/><i>knowledge layer</i>"]
-    H["<b>xmu</b><br/>How does the team work?<br/><i>agent harness</i>"]
-    R["<b>xmu runtime</b><br/>Where does the work run, safely and together?<br/><i>execution core</i>"]
-    K -- "briefs agents with<br/>the right knowledge" --> H
-    H -- "runs on" --> R
-    H -. "what gets applied<br/>sharpens the next briefing" .-> K
-```
-
-| Layer | Project | Status |
-|---|---|---|
-| Knowledge | **xkg**: your outside knowledge, applied where it fits in your code | Live · open source (MIT) · [xkg.xmu.sh](https://xkg.xmu.sh) |
-| Harness | **xmu**: a full engineering team for any coding agent | In development · [xmu.sh](https://xmu.sh) |
-| Runtime | **xmu runtime**: a governed, multiplayer execution core in Rust | In development |
+I work end to end. I frame the research question, design the architecture and its contracts, direct AI agents to build it, review the code, and hold the result to evidence.
 
 <p align="left">
   <img src="assets/logos/xkg-rounded.svg" alt="xkg logo" width="48" height="48" />
 </p>
 
-### xkg: learn it once, your AI applies it
+## xkg: a knowledge engine for people working with AI
 
-We acquire far more knowledge than we apply. xkg captures what you read (articles, docs, talks, notes) into a private GitHub repo you own, matches it to the repos and files where it could change something, and has your coding agent offer it at the start of your next session. It works over MCP with Claude Code, Codex, Cursor, Gemini CLI and Copilot.
+> *How can humans and AI keep drawing on what people have learned, and apply it when it becomes relevant?*
 
-The question behind it: *how do we raise the odds that acquired knowledge gets applied at the right moment, by humans and by AI?*
+We acquire far more knowledge than we ever apply. A second brain stores what you read. It still waits for you to remember that it exists and to search for it at the right moment, and that's the part people are bad at.
 
-Design choices I'd defend:
-
-- **Every claim carries its receipt.** Each takeaway is backed by an exact quote, and xkg checks that the quote really is in the source.
-- **xkg never sees your code.** Matching uses file and function names at most. Your agent reads the code locally and asks before changing anything.
-- **Only a commit counts as an apply.** "Interesting" is not the metric. Knowledge counts when it changes the work.
-- **Learning without a model.** Applies, refusals and reverts are counted per file and repo, and every count halves every 30 days. It's cheap, explainable and easy to audit.
+xkg goes after that part. It brings back what you learned when the work in front of you calls for it, without anyone having to search. That includes a principle from an entirely different field that fits today's problem.
 
 [Try it](https://xkg.xmu.sh) · [Code](https://github.com/xmu-labs/xkg) · [How it works](https://github.com/xmu-labs/xkg/blob/main/docs/how-it-works.md) · [npm](https://www.npmjs.com/package/@xmu-labs/xkg)
 
-### xmu: make any coding agent work the way you do
+### The loop
+
+```mermaid
+flowchart LR
+    C["<b>Capture</b><br/>source-checked quote<br/>+ 'Use it when' line"] --> Q["<b>Cue</b><br/>a task or decision<br/>comes up"]
+    Q --> E["<b>Evaluate</b><br/>structural fit,<br/>not word overlap"]
+    E --> R{"Anything<br/>truly useful?"}
+    R -- "yes" --> S["<b>Surface</b> up to 3,<br/>with source and why"]
+    R -- "no" --> Z["<b>Stay silent</b>"]
+    S --> U["<b>Use</b><br/>you and your agent decide"]
+    U -. "learn from use" .-> C
+```
+
+**Live today:** capture from the web app or any MCP agent, with every takeaway backed by a quote that xkg checks is really in the source. Captures go to a private GitHub repo you own. It sets up five coding agents with one command (`npx @xmu-labs/xkg init`): Claude Code, Codex, Cursor, Gemini CLI and Copilot. It also has briefing and search.
+
+**What I'm researching now:** recall triggered by context. The system recognizes the moment by itself and decides whether anything you know is worth an interruption.
+
+### Design choices I'd defend
+
+- **xkg has to earn the right to interrupt.** Silence is a feature. A weak reminder costs attention and can bias a decision. So I measure abstention model by model, and automatic recall stays off until a model reliably stays quiet when nothing fits.
+- **Relevance isn't value.** Finding a matching capture, knowing when to stay quiet and actually improving a decision are three different outcomes, and I measure them separately. The north star is decisions that got better because of recall, compared with working without it. Opening a capture doesn't count.
+- **Structure over surface.** The "Use it when" line describes the *situation* a capture helps with, never its topic. That way an idea can come back in a different field, and look-alikes that share only words get rejected.
+- **Every claim carries its receipt.** Quotes are checked at capture time, sources are kept, and fabricated evidence has zero tolerance.
+- **Your knowledge, your keys, your code stays home.** The captures live in your repo. You pick the model provider and pay it directly. xkg never sees your code, only file and function names at most.
+- **Grounded in cognitive science.** Encoding specificity, analogical transfer (Gentner; Gick and Holyoak) and the cost of retrieval shape the hypotheses. Experiments decide what ships.
+
+## Also building: xmu
+
+The other half of my work is about how humans and agents share engineering work safely. It's in development, at [xmu.sh](https://xmu.sh).
+
+### xmu harness: make any coding agent work the way you do
 
 One coding agent is a developer. xmu gives it a team: product manager, architect, engineer, developer, QA, tech lead, technical writer and more. That's 12 agents and 76 skills, all plain Markdown you can read and adapt. You talk to one of them, Lio, and Lio hands the work to the others. One command packs the team into the host coding agent (OpenCode today).
 
@@ -67,11 +72,11 @@ Design choices I'd defend:
 - **No join by link.** A participant joins only with an explicit, revocable grant (`observe` or `steer`), and granting is itself an event in the log.
 - **Sandboxed by the OS** (bubblewrap on Linux, `sandbox-exec` on macOS), with 2,000+ Rust tests behind it.
 
+## Founded before: HoliPet
+
 <p align="left">
   <img src="assets/logos/holipet-rounded.svg" alt="HoliPet logo" width="48" height="48" />
 </p>
-
-### HoliPet
 
 An AI assistant that helps people care for their pets. I founded and built it. Forbes Centroamérica mentioned it and quoted me in an article on pet care businesses in Latin America.
 
@@ -87,7 +92,7 @@ An AI assistant that helps people care for their pets. I founded and built it. F
 
 ## Get in touch
 
-I like talking about agent governance, knowledge that compounds, and how teams of humans and agents should share work.
+I like talking about when AI should stay silent, how to evaluate whether an agent made the work better, and how humans and agents should share work.
 
 [LinkedIn](https://linkedin.com/in/sofia-padron-valdez) · [Email](mailto:sofia@spvtechnology.com)
 
