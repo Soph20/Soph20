@@ -75,7 +75,6 @@ HoliPet is an AI assistant that helps people care for their pets. I founded and 
 ## How I think
 
 - **Start with the hardest assumption.** Test it against something simpler before building anything around it.
-- **Design the seams first.** Contracts, permissions and failure modes are the expensive parts to change later.
 - **Evidence over claims.** "Done" means something was checked.
 - **The tool adapts to the person.** You own the workflow and the data, and you choose the models.
 
