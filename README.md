@@ -37,6 +37,8 @@ AI models come and go. The way you build software shouldn't have to start over e
 
 **Where it's going:** a team you can take to any model, one that learns from its mistakes. Later, a shared space where people and agents work on the same thing at the same time.
 
+xmu actually started as an agent runtime I designed in Rust. I paused it to bring the same team to the coding agents people already use, because shipping where people already are beats owning the engine. I'll pick the runtime back up once the portable version feels great.
+
 In the works at [xmu.sh](https://xmu.sh).
 
 <br>
