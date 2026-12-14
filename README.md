@@ -1,10 +1,8 @@
 # Hi, I'm Soph
 
-**I build AI that draws on what people have learned, and knows when to stay silent.**
+**I'm a builder who thinks in systems.** When I look at a problem, I look for the loop behind it: what goes in, what comes out, what feeds back, and where it quietly breaks. I design the seams first (contracts, permissions, failure modes), then direct AI agents to build the rest, and I hold the result to evidence.
 
-Most AI tools are judged by what they say. I'm more interested in what they choose *not* to say, and in whether the things they do say actually make your work better.
-
-I work end to end: I frame the question, design the system, direct AI agents to build it, and hold the result to evidence.
+Right now I'm pointing that lens at one question: **how should people and AI actually work together?** Two projects came out of it.
 
 <p align="left">
   <img src="assets/logos/xkg-rounded.svg" alt="xkg logo" width="48" height="48" />
