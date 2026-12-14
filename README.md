@@ -1,6 +1,6 @@
 # Hi, I'm Soph
 
-**I build AI that knows when to speak and when to stay silent.**
+**I build AI that draws on what people have learned, and knows when to stay silent.**
 
 Most AI tools are judged by what they say. I'm more interested in what they choose *not* to say, and in whether the things they do say actually make your work better.
 
@@ -10,35 +10,40 @@ I work end to end: I frame the question, design the system, direct AI agents to 
   <img src="assets/logos/xkg-rounded.svg" alt="xkg logo" width="48" height="48" />
 </p>
 
-## xkg: what if everything you've learned showed up exactly when you need it?
+## xkg: give your AI the moment of "wait, this reminds me of something"
 
-You read a paper, a post or a talk that changes how you think. Three months later you hit the problem it would have solved, and you've forgotten it ever existed.
+A detail in today's work brings back something you learned years ago, and you change course before you make a mistake. That moment of recognition is one of the most valuable things a person brings to their work. AI doesn't have it for *your* experience.
 
-A second brain stores what you read. **xkg tries to recognize the moment it matters.** That includes the idea from a completely different field that happens to fit today's problem. Then it hands that knowledge to you and your AI agent, with the source to prove it.
+The model brings what it learned in training. You bring the articles, conversations, observations and experiences you choose to share. **xkg is a personal knowledge engine designed to recognize when one of them matters, bring it into the conversation with its source, and stay quiet when it adds nothing.**
+
+> The work itself should trigger the connection. Neither you nor your agent should have to remember what to look for.
 
 ```mermaid
 flowchart LR
-    C["You learn something"] --> Q["Later, a problem<br/>comes up"]
-    Q --> E{"Is anything you<br/>learned worth<br/>interrupting for?"}
+    C["You learn something"] --> Q["Later, a detail<br/>in your work"]
+    Q --> E{"Does anything you<br/>learned change<br/>this decision?"}
     E -- "yes" --> S["Bring it back,<br/>with its source and why"]
     E -- "no" --> Z["Stay silent"]
 ```
 
 The questions I'm working on:
 
-- **When has an AI earned the right to interrupt you?** A weak reminder isn't harmless. It costs attention and can nudge a decision the wrong way.
-- **How do you recognize an analogy, not just a keyword?** The most useful knowledge often comes from a field that shares no words with your problem.
-- **How do you prove a reminder made the work better?** Finding a relevant note is easy. Changing a decision for the better is the real test.
+- **Can a cue in ordinary work trigger recall, the way it does for people?** Nobody should have to ask.
+- **How do you recognize an analogy, not just a keyword?** A lesson from an animal shelter can fit an agent workflow that shares none of its words.
+- **When has an AI earned the right to interrupt you?** A weak reminder costs attention and can nudge a decision the wrong way.
+- **How do you prove a reminder made the work better,** beyond what the same agent would have done anyway?
 
-Your captures live in a GitHub repo you own. You choose the AI model, and xkg never sees your code. It's live and open source, and it works with Claude Code, Codex, Cursor, Gemini CLI and Copilot.
+Today you can save knowledge to a private GitHub repo you own, search it, and get a briefing for the task at hand. It works with Claude Code, Codex, Cursor, Gemini CLI and Copilot. You choose the model, and xkg never sees your code. The goal: knowledge that compounds through application, not accumulation.
 
 [Try it](https://xkg.xmu.sh) · [Code](https://github.com/xmu-labs/xkg) · [How it works](https://github.com/xmu-labs/xkg/blob/main/docs/how-it-works.md)
 
 ## Also building: xmu
 
-**What would it take to trust a team of AI agents with real engineering work?**
+**AI models will come and go. The engineering knowledge you build with them should stay with you.**
 
-xmu gives a coding agent a whole team: product manager, architect, engineer, QA, reviewer and more. Each stage of the work has to show evidence before the next one starts. Underneath is a runtime where several people and agents can share one live session. Every action is recorded, budgets stop a run when they're reached, and the steps that can't be undone stay with a human.
+xmu turns your engineering workflow into an agentic team that learns how you build. You bring a problem, your way of doing things and a spending limit, and you talk to one agent, Lio. Lio challenges weak assumptions, recommends a model for each job and coordinates the specialists. You decide which models can run, what good work looks like and which decisions stay with you.
+
+Switch providers and the team comes with you: its roles, skills, workflow, quality standards and the lessons you approved.
 
 It's in development, at [xmu.sh](https://xmu.sh).
 
