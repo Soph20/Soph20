@@ -2,9 +2,11 @@
 
 I'm a product builder. I've rolled out a logistics platform to stores across Mexico, run enterprise messaging APIs in France, and founded an AI startup for pet care. These days I build almost everything with AI agents, at work and on my own projects.
 
-Not long ago, an AI reviewer on one of my projects told me the tests passed. It had no way to run tests. It just said so, and the change was approved. I gave a different model the same instructions, and it flagged the claim as unverified.
+A while back, one of my AI engineer agents kept doing something strange. It would spot a security risk, an API key stored in plain text, warn me about it, and then build it anyway. I rewrote its instructions three times and got the same result every time.
 
-That's the moment that stuck with me. AI agents are becoming our teammates, but the tools around them were never built for teammates who aren't human. I keep running into two gaps:
+The problem wasn't the prompt. My architect agent had already approved that design, and the engineer was told to follow the architect. Its safety rules lost to the org chart.
+
+That's when it clicked for me: making agents work well together is a systems problem, not a prompt problem. AI agents are becoming our teammates, but the tools around them were never built for teammates who aren't human. I keep running into two gaps:
 
 - **They don't know what you know.** You read the article, learned the lesson, got burned once. Your agent wasn't there. And if you have to say "remember that article I saved?", you've already done the hard part yourself.
 - **They don't work the way you work.** You end up carrying the whole process in your head: turning your standards into prompts, picking the right model for each job, double-checking every handoff. Then you switch models and start over.
