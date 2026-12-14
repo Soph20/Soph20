@@ -1,10 +1,13 @@
 # Hi, I'm Soph 👋
 
-I'm a builder who thinks in systems. When something breaks, I want to see the whole loop: what goes in, what comes out, and where it quietly goes wrong.
+AI agents are quickly becoming our teammates. But the tools we work with were never built for teammates who aren't human.
 
-These days I'm pointing that at one question: **how should people and AI actually work together?**
+I feel it every day, because I build almost everything with AI agents now. I keep running into the same two gaps:
 
-I'm working on two answers.
+- **They don't know what you know.** You read the article, learned the lesson, got burned once. Your agent wasn't there. And if you have to say "remember that article I saved?", you've already done the hard part yourself.
+- **They don't work the way you work.** You end up carrying the whole process in your head: turning your standards into prompts, picking the right model for each job, double-checking every handoff. Then you switch models and start over.
+
+I think in systems, so I'm going after both gaps at the root. Here's what I'm building.
 
 <br>
 
