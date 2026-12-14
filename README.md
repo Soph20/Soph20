@@ -4,8 +4,6 @@
 
 I'm a product builder. I've rolled out a logistics platform to stores across Mexico, run enterprise messaging APIs in France, and founded an AI startup for pet care.
 
-👉 **[Try xkg](https://xkg.xmu.sh)** · [LinkedIn](https://linkedin.com/in/sofia-padron-valdez) · [Email](mailto:sofia@spvtechnology.com)
-
 ### Start here
 
 | Project | The question I'm working on |
@@ -99,6 +97,6 @@ I founded and built [HoliPet](https://app.holipet.io/demo), an AI assistant for 
 
 I'd love to hear from you if you're building with agents, figuring out how to tell whether AI actually helped, or just have a strong opinion about when AI should keep quiet. I also want to hear if you think I'm asking the wrong question.
 
-[LinkedIn](https://linkedin.com/in/sofia-padron-valdez) · [Email](mailto:sofia@spvtechnology.com)
+👉 **[Try xkg](https://xkg.xmu.sh)** · [LinkedIn](https://linkedin.com/in/sofia-padron-valdez) · [Email](mailto:sofia@spvtechnology.com)
 
 I speak Spanish, English and French. 🇲🇽 🇺🇸 🇫🇷
