@@ -1,8 +1,8 @@
 # Hi, I'm Soph 👋
 
-**I design the systems that turn AI agents from impressive demos into teammates you can trust, and I build them with agents.**
+**I design the systems that turn AI agents from impressive demos into teammates you can trust.** That's also how I build: I design the system, direct AI agents to write the code, and put checks, evals and guardrails around every step so it has to prove itself before it ships.
 
-I'm a product builder. I've rolled out a logistics platform to stores across Mexico, run enterprise messaging APIs in France, and founded an AI startup for pet care. These days I build almost everything with AI agents, and I design the checks, evals and guardrails that make them trustworthy enough to ship real code.
+I'm a product builder. I've rolled out a logistics platform to stores across Mexico, run enterprise messaging APIs in France, and founded an AI startup for pet care.
 
 👉 **[Try xkg](https://xkg.xmu.sh)** · [LinkedIn](https://linkedin.com/in/sofia-padron-valdez) · [Email](mailto:sofia@spvtechnology.com)
 
