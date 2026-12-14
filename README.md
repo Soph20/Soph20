@@ -1,6 +1,6 @@
 # Hi, I'm Soph 👋
 
-**I design the systems that turn AI agents from impressive demos into teammates you can trust.** That's also how I build: I design the system, direct AI agents to write the code, and put checks, evals and guardrails around every step so it has to prove itself before it ships.
+**I design the systems around AI that you can trust, and make agents real teammates.** That's also how I build: I design the system, direct AI agents to write the code, and put checks, evals and guardrails around every step so it has to prove itself before it ships.
 
 I'm a product builder. I've rolled out a logistics platform to stores across Mexico, run enterprise messaging APIs in France, and founded an AI startup for pet care.
 
