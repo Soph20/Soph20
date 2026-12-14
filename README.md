@@ -1,99 +1,68 @@
 # Hi, I'm Soph
 
-**I build AI systems that know when to speak and when to stay silent.**
+**I build AI that knows when to speak and when to stay silent.**
 
-I work end to end. I frame the research question, design the architecture and its contracts, direct AI agents to build it, review the code, and hold the result to evidence.
+Most AI tools are judged by what they say. I'm more interested in what they choose *not* to say, and in whether the things they do say actually make your work better.
+
+I work end to end: I frame the question, design the system, direct AI agents to build it, and hold the result to evidence.
 
 <p align="left">
   <img src="assets/logos/xkg-rounded.svg" alt="xkg logo" width="48" height="48" />
 </p>
 
-## xkg: a knowledge engine for people working with AI
+## xkg: what if everything you've learned showed up exactly when you need it?
 
-> *How can humans and AI keep drawing on what people have learned, and apply it when it becomes relevant?*
+You read a paper, a post or a talk that changes how you think. Three months later you hit the problem it would have solved, and you've forgotten it ever existed.
 
-We acquire far more knowledge than we ever apply. A second brain stores what you read. It still waits for you to remember that it exists and to search for it at the right moment, and that's the part people are bad at.
-
-xkg goes after that part. It brings back what you learned when the work in front of you calls for it, without anyone having to search. That includes a principle from an entirely different field that fits today's problem.
-
-[Try it](https://xkg.xmu.sh) · [Code](https://github.com/xmu-labs/xkg) · [How it works](https://github.com/xmu-labs/xkg/blob/main/docs/how-it-works.md) · [npm](https://www.npmjs.com/package/@xmu-labs/xkg)
-
-### The loop
+A second brain stores what you read. **xkg tries to recognize the moment it matters.** That includes the idea from a completely different field that happens to fit today's problem. Then it hands that knowledge to you and your AI agent, with the source to prove it.
 
 ```mermaid
 flowchart LR
-    C["<b>Capture</b><br/>source-checked quote<br/>+ 'Use it when' line"] --> Q["<b>Cue</b><br/>a task or decision<br/>comes up"]
-    Q --> E["<b>Evaluate</b><br/>structural fit,<br/>not word overlap"]
-    E --> R{"Anything<br/>truly useful?"}
-    R -- "yes" --> S["<b>Surface</b> up to 3,<br/>with source and why"]
-    R -- "no" --> Z["<b>Stay silent</b>"]
-    S --> U["<b>Use</b><br/>you and your agent decide"]
-    U -. "learn from use" .-> C
+    C["You learn something"] --> Q["Later, a problem<br/>comes up"]
+    Q --> E{"Is anything you<br/>learned worth<br/>interrupting for?"}
+    E -- "yes" --> S["Bring it back,<br/>with its source and why"]
+    E -- "no" --> Z["Stay silent"]
 ```
 
-**Live today:** capture from the web app or any MCP agent, with every takeaway backed by a quote that xkg checks is really in the source. Captures go to a private GitHub repo you own. It sets up five coding agents with one command (`npx @xmu-labs/xkg init`): Claude Code, Codex, Cursor, Gemini CLI and Copilot. It also has briefing and search.
+The questions I'm working on:
 
-**What I'm researching now:** recall triggered by context. The system recognizes the moment by itself and decides whether anything you know is worth an interruption.
+- **When has an AI earned the right to interrupt you?** A weak reminder isn't harmless. It costs attention and can nudge a decision the wrong way.
+- **How do you recognize an analogy, not just a keyword?** The most useful knowledge often comes from a field that shares no words with your problem.
+- **How do you prove a reminder made the work better?** Finding a relevant note is easy. Changing a decision for the better is the real test.
 
-### Design choices I'd defend
+Your captures live in a GitHub repo you own. You choose the AI model, and xkg never sees your code. It's live and open source, and it works with Claude Code, Codex, Cursor, Gemini CLI and Copilot.
 
-- **xkg has to earn the right to interrupt.** Silence is a feature. A weak reminder costs attention and can bias a decision. So I measure abstention model by model, and automatic recall stays off until a model reliably stays quiet when nothing fits.
-- **Relevance isn't value.** Finding a matching capture, knowing when to stay quiet and actually improving a decision are three different outcomes, and I measure them separately. The north star is decisions that got better because of recall, compared with working without it. Opening a capture doesn't count.
-- **Structure over surface.** The "Use it when" line describes the *situation* a capture helps with, never its topic. That way an idea can come back in a different field, and look-alikes that share only words get rejected.
-- **Every claim carries its receipt.** Quotes are checked at capture time, sources are kept, and fabricated evidence has zero tolerance.
-- **Your knowledge, your keys, your code stays home.** The captures live in your repo. You pick the model provider and pay it directly. xkg never sees your code, only file and function names at most.
-- **Grounded in cognitive science.** Encoding specificity, analogical transfer (Gentner; Gick and Holyoak) and the cost of retrieval shape the hypotheses. Experiments decide what ships.
+[Try it](https://xkg.xmu.sh) · [Code](https://github.com/xmu-labs/xkg) · [How it works](https://github.com/xmu-labs/xkg/blob/main/docs/how-it-works.md)
 
 ## Also building: xmu
 
-The other half of my work is about how humans and agents share engineering work safely. It's in development, at [xmu.sh](https://xmu.sh).
+**What would it take to trust a team of AI agents with real engineering work?**
 
-### xmu harness: make any coding agent work the way you do
+xmu gives a coding agent a whole team: product manager, architect, engineer, QA, reviewer and more. Each stage of the work has to show evidence before the next one starts. Underneath is a runtime where several people and agents can share one live session. Every action is recorded, budgets stop a run when they're reached, and the steps that can't be undone stay with a human.
 
-One coding agent is a developer. xmu gives it a team: product manager, architect, engineer, developer, QA, tech lead, technical writer and more. That's 12 agents and 76 skills, all plain Markdown you can read and adapt. You talk to one of them, Lio, and Lio hands the work to the others. One command packs the team into the host coding agent (OpenCode today).
+It's in development, at [xmu.sh](https://xmu.sh).
 
-Work moves through 11 stages, from intake to "watch and learn". Each stage closes at a gate that needs evidence: a PM sign-off, a red test suite before the build, a QA report that names the head commit.
-
-Design choices I'd defend:
-
-- **Agents declare needs, never models.** An agent says it needs deep, moderate or light reasoning. You bind the model, so the team outlives any single model.
-- **Least privilege by default.** Each agent is its own GitHub app. A token lasts one hour, covers one repository and only the rights that call needs, and the model never sees it.
-- **Humans keep the irreversible steps.** No agent can merge, push to `main` or force-push. Approving stays yours.
-
-### xmu runtime: governed, multiplayer execution
-
-The runtime is where agent work runs. It is designed from its first contract so that several people and agents can watch one live run and, with permission, redirect it.
-
-Design choices I'd defend:
-
-- **Two planes, one contract.** A Rust execution core and a TypeScript control plane meet only at a frozen, language-neutral JSON Schema contract. Any piece can move between Rust and TypeScript without breaking what's around it.
-- **One append-only event log** is the audit trail, the run record and the live feed for whoever joins. It records behavior, never raw content or secrets.
-- **Budgets fail closed.** When a ceiling on turns, tool calls or spend is reached, the run stops with a reason from a closed set.
-- **No join by link.** A participant joins only with an explicit, revocable grant (`observe` or `steer`), and granting is itself an event in the log.
-- **Sandboxed by the OS** (bubblewrap on Linux, `sandbox-exec` on macOS), with 2,000+ Rust tests behind it.
-
-## Founded before: HoliPet
+## Before this: HoliPet
 
 <p align="left">
   <img src="assets/logos/holipet-rounded.svg" alt="HoliPet logo" width="48" height="48" />
 </p>
 
-An AI assistant that helps people care for their pets. I founded and built it. Forbes Centroamérica mentioned it and quoted me in an article on pet care businesses in Latin America.
+HoliPet is an AI assistant that helps people care for their pets. I founded and built it, and Forbes Centroamérica quoted me in a piece on pet care businesses in Latin America.
 
 [Demo](https://app.holipet.io/demo) · [Forbes article](https://forbescentroamerica.com/2025/07/17/pettech-una-industria-que-crece-y-representa-nuevas-oportunidades-de-negocio-en-latinoamerica/)
 
-## How I approach problems
+## How I think
 
-1. **Start with the hardest assumption.** I test it against a simpler approach before building anything around it.
-2. **Design the seams first.** Contracts, permissions and failure modes come before features, because they are the expensive parts to change later.
-3. **Make tradeoffs explicit.** Each decision gets written down with the options I rejected and why.
-4. **Require evidence.** "Done" means tests, a check or a measured outcome, never a claim.
-5. **Adapt the tool to the person.** You own the workflow, your data stays yours, and you choose the models.
+- **Start with the hardest assumption.** Test it against something simpler before building anything around it.
+- **Design the seams first.** Contracts, permissions and failure modes are the expensive parts to change later.
+- **Evidence over claims.** "Done" means something was checked.
+- **The tool adapts to the person.** You own the workflow and the data, and you choose the models.
 
-## Get in touch
+## Let's talk
 
-I like talking about when AI should stay silent, how to evaluate whether an agent made the work better, and how humans and agents should share work.
+If any of these questions keep you up at night too, I'd love to hear from you. Maybe you're building agents, studying how people and AI decide together, or hiring for that work. Or maybe you just think I'm asking the wrong question.
 
-[LinkedIn](https://linkedin.com/in/sofia-padron-valdez) · [Email](mailto:sofia@spvtechnology.com)
+**[LinkedIn](https://linkedin.com/in/sofia-padron-valdez) · [Email](mailto:sofia@spvtechnology.com)**
 
-I speak Spanish, English and French.
+I speak Spanish, English and French. 🇲🇽 🇺🇸 🇫🇷
