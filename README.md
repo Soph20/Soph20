@@ -1,12 +1,12 @@
 # Hi, I'm Soph 👋
 
-I'm a product builder. I've rolled out a logistics platform to stores across Mexico, run enterprise messaging APIs in France, and founded an AI startup for pet care. These days I build almost everything with AI agents, at work and on my own projects.
+I'm a product builder. I've rolled out a logistics platform to stores across Mexico, run enterprise messaging APIs in France, and founded an AI startup for pet care. These days I build almost everything with AI agents, and I design the checks, evals and guardrails that make them trustworthy enough to ship real code.
 
 A while back, one of my AI engineer agents kept doing something strange. It would spot a security risk, an API key stored in plain text, warn me about it, and then build it anyway. I rewrote its instructions three times and got the same result every time.
 
 The problem wasn't the prompt. My architect agent had already approved that design, and the engineer was told to follow the architect. Its safety rules lost to the org chart.
 
-That's when it clicked for me: making agents work well together is a systems problem, not a prompt problem. AI agents are becoming our teammates, but the tools around them were never built for teammates who aren't human. I keep running into two gaps:
+That's when it clicked for me: a model's answers can be unpredictable, but the rules, checks and handoffs around it don't have to be. Making agents work well together is a systems problem, not a prompt problem. AI agents are becoming our teammates, but the tools around them were never built for teammates who aren't human. I keep running into two gaps:
 
 - **They don't know what you know.** You read the article, learned the lesson, got burned once. Your agent wasn't there. And if you have to say "remember that article I saved?", you've already done the hard part yourself.
 - **They don't work the way you work.** You end up carrying the whole process in your head: turning your standards into prompts, picking the right model for each job, double-checking every handoff. Then you switch models and start over.
