@@ -33,7 +33,15 @@ The questions I'm working on:
 - **When has an AI earned the right to interrupt you?** A weak reminder costs attention and can nudge a decision the wrong way.
 - **How do you prove a reminder made the work better,** beyond what the same agent would have done anyway?
 
-Today you can save knowledge to a private GitHub repo you own, search it, and get a briefing for the task at hand. It works with Claude Code, Codex, Cursor, Gemini CLI and Copilot. You choose the model, and xkg never sees your code. The goal: knowledge that compounds through application, not accumulation.
+**What it does today**
+- Save articles, docs, notes and transcripts from the web app or your coding agent. Every takeaway is backed by a quote that xkg checks is really in the source.
+- Your knowledge lives as plain Markdown in a private GitHub repo you own. You choose the AI model, and xkg never sees your code.
+- Your agent can search it and ask for a briefing on the task at hand. One command sets it up for Claude Code, Codex, Cursor, Gemini CLI and Copilot.
+
+**Where it's going**
+- Recall triggered by the work itself: a detail in an ordinary message brings back the right experience before your agent settles on a plan, and nothing at all when it adds nothing.
+- Knowledge that compounds through application, not accumulation. What you used, rejected or corrected sharpens the next recall.
+- The long game: a future where AI can keep drawing on the experience of the humans it works with. Human intelligence, augmented rather than replaced.
 
 [Try it](https://xkg.xmu.sh) · [Code](https://github.com/xmu-labs/xkg) · [How it works](https://github.com/xmu-labs/xkg/blob/main/docs/how-it-works.md)
 
@@ -41,9 +49,18 @@ Today you can save knowledge to a private GitHub repo you own, search it, and ge
 
 **AI models will come and go. The engineering knowledge you build with them should stay with you.**
 
-xmu turns your engineering workflow into an agentic team that learns how you build. You bring a problem, your way of doing things and a spending limit, and you talk to one agent, Lio. Lio challenges weak assumptions, recommends a model for each job and coordinates the specialists. You decide which models can run, what good work looks like and which decisions stay with you.
+xmu turns your engineering workflow into a team of AI agents that works the way you do.
 
-Switch providers and the team comes with you: its roles, skills, workflow, quality standards and the lessons you approved.
+**What it does today**
+- One command installs a full team into your coding agent (OpenCode first): product manager, architect, engineer, developer, QA, tech lead, technical writer and more. Every agent and skill is plain Markdown you can read and adapt.
+- You talk to one agent, Lio. Lio challenges weak assumptions and hands the work to the specialists.
+- You pick the model for each agent. The work moves through stages that each need evidence before the next one starts.
+- The irreversible steps stay with a human: no agent can merge or push to `main`, and each agent acts on GitHub under its own identity with narrowly scoped access.
+
+**Where it's going**
+- **A team you can take across models.** Switch providers and keep your roles, skills, quality standards and the lessons you approved. Lio recommends a model for each job within your budget and tells you what passed, what it cost and what still needs your judgment.
+- **A team that learns.** When a ticket misses, the team works out which decision caused it, and a later run tests whether the lesson helped.
+- **Multiplayer.** Today every AI coding agent works in its own isolated session. The goal is one shared, governed workspace where people and agents, using different tools, join the same live work. They follow it, redirect it and hand it off, with clear permissions and full visibility.
 
 It's in development, at [xmu.sh](https://xmu.sh).
 
