@@ -13,6 +13,19 @@ I'm a product builder. I've rolled out a logistics platform to stores across Mex
 | [**xkg**](https://xkg.xmu.sh) | How can AI use what *you* learned, and know when to stay quiet? |
 | [**xmu**](https://xmu.sh) | How do you get a team of AI agents to show proof before they hand off work? |
 
+<details>
+<summary><strong>What I can do</strong></summary>
+<br>
+
+- **Agent orchestration and harness design.** I design how a team of agents splits the work and hands it off, for example a workflow kept as data, so the process can change without rewriting the agents.
+- **Evals and agent reliability.** I make "done" something you can check. An agent's report that it finished never counts: a separate check compares the claim against the actual change.
+- **Safety and governance for agents.** I set the limits agents can't talk their way around: sandboxed commands, hard spending caps, and a separate identity for every agent.
+- **Knowledge and retrieval for AI.** I design how AI finds and uses what people know, for example xkg's quote-checked captures, served to coding agents through MCP.
+- **Product strategy, from zero to one.** I take an idea from problem to a shipped product, and I pause my own work when the evidence points somewhere else, like moving xmu from its runtime to the tools people already use.
+- **AI-native delivery.** I write the spec and the rules, AI agents write the code, and every step has to prove itself before it ships. Each decision gets written down with the reasons behind it.
+
+</details>
+
 <br>
 
 ### How I got here
