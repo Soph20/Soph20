@@ -35,6 +35,6 @@ I design architectures, orchestrate implementation with AI agents, and use tests
 
 I've rolled out a logistics platform across stores in Mexico, worked on enterprise messaging APIs in France, and founded an AI startup in pet care. I bring product judgment and a systems mindset to the engineering problems I work on.
 
-[xmu labs](https://xmu.sh) · [LinkedIn](https://linkedin.com/in/sofia-padron-valdez) · [Email](mailto:sofia@spvtechnology.com)
+[LinkedIn](https://linkedin.com/in/sofia-padron-valdez) · [Email](mailto:sofia@spvtechnology.com)
 
 Spanish · English · French
