@@ -6,11 +6,20 @@ I build systems that make AI useful, reliable, and accountable in real workflows
 
 ### Products I've built
 
-| Product | What it does | Explore |
-| --- | --- | --- |
-| <img src="assets/logos/xkg-rounded.svg" alt="xkg logo" width="44" height="44" /><br>**xkg** | Open-source knowledge infrastructure that helps AI agents draw on what humans learn. | [Code](https://github.com/xmu-labs/xkg) · [Try it](https://xkg.xmu.sh) · [npm](https://www.npmjs.com/package/@xmu-labs/xkg) |
-| <img src="assets/logos/xmu.svg" alt="xmu logo" width="44" height="44" /><br>**xmu** | Infrastructure for reliable collaboration between humans and AI agents in software engineering. In development. | [Website](https://xmu.sh) |
-| <img src="assets/logos/holipet-rounded.svg" alt="HoliPet logo" width="44" height="44" /><br>**HoliPet** | An AI assistant I founded and built to help people take better care of their animals. | [Demo](https://app.holipet.io/demo) · [Forbes Centroamérica](https://forbescentroamerica.com/2025/07/17/pettech-una-industria-que-crece-y-representa-nuevas-oportunidades-de-negocio-en-latinoamerica/) |
+<table>
+  <tr>
+    <td width="64" align="center"><img src="assets/logos/xkg-rounded.svg" alt="xkg logo" width="48" height="48" /></td>
+    <td><strong>xkg</strong><br>Open-source knowledge infrastructure that helps AI agents draw on what humans learn.<br><br><a href="https://xkg.xmu.sh"><img alt="Try xkg" src="https://img.shields.io/badge/Try%20xkg-47445F?style=flat" /></a> <a href="https://github.com/xmu-labs/xkg"><img alt="View source" src="https://img.shields.io/badge/View%20source-24292F?style=flat&logo=github&logoColor=white" /></a></td>
+  </tr>
+  <tr>
+    <td width="64" align="center"><img src="assets/logos/xmu.svg" alt="xmu logo" width="48" height="48" /></td>
+    <td><strong>xmu</strong> · <em>In development</em><br>Infrastructure for reliable collaboration between humans and AI agents in software engineering.<br><br><a href="https://xmu.sh"><img alt="Explore xmu" src="https://img.shields.io/badge/Explore%20xmu-254D78?style=flat" /></a></td>
+  </tr>
+  <tr>
+    <td width="64" align="center"><img src="assets/logos/holipet-rounded.svg" alt="HoliPet logo" width="48" height="48" /></td>
+    <td><strong>HoliPet</strong><br>An AI assistant I founded and built to help people take better care of their animals.<br><br><a href="https://app.holipet.io/demo"><img alt="Try the demo" src="https://img.shields.io/badge/Try%20the%20demo-47445F?style=flat" /></a> <a href="https://forbescentroamerica.com/2025/07/17/pettech-una-industria-que-crece-y-representa-nuevas-oportunidades-de-negocio-en-latinoamerica/"><img alt="Read the Forbes feature" src="https://img.shields.io/badge/Read%20the%20Forbes%20feature-24292F?style=flat" /></a></td>
+  </tr>
+</table>
 
 ### How I think about AI systems
 
@@ -26,6 +35,6 @@ I design architectures, orchestrate implementation with AI agents, and use tests
 
 I've rolled out a logistics platform across stores in Mexico, worked on enterprise messaging APIs in France, and founded an AI startup in pet care. I bring product judgment and a systems mindset to the engineering problems I work on.
 
-[Website](https://xmu.sh) · [LinkedIn](https://linkedin.com/in/sofia-padron-valdez) · [Email](mailto:sofia@spvtechnology.com)
+[xmu labs](https://xmu.sh) · [LinkedIn](https://linkedin.com/in/sofia-padron-valdez) · [Email](mailto:sofia@spvtechnology.com)
 
 Spanish · English · French
