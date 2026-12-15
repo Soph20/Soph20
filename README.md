@@ -17,7 +17,7 @@ I build systems that make AI useful, reliable, and accountable in real workflows
   </tr>
   <tr>
     <td width="64" align="center"><img src="assets/logos/holipet-rounded.svg" alt="HoliPet logo" width="48" height="48" /></td>
-    <td><strong>HoliPet</strong><br>An AI assistant I founded and built to help people take better care of their animals.<br><br><a href="https://app.holipet.io/demo"><img alt="Try the demo" src="https://img.shields.io/badge/Try%20the%20demo-47445F?style=flat" /></a> <a href="https://forbescentroamerica.com/2025/07/17/pettech-una-industria-que-crece-y-representa-nuevas-oportunidades-de-negocio-en-latinoamerica/"><img alt="Read the Forbes feature" src="https://img.shields.io/badge/Read%20the%20Forbes%20feature-24292F?style=flat" /></a></td>
+    <td><strong>HoliPet</strong><br>An AI assistant I founded and built to help people take better care of their furry family.<br><br><a href="https://app.holipet.io/demo"><img alt="Try the demo" src="https://img.shields.io/badge/Try%20the%20demo-47445F?style=flat" /></a> <a href="https://forbescentroamerica.com/2025/07/17/pettech-una-industria-que-crece-y-representa-nuevas-oportunidades-de-negocio-en-latinoamerica/"><img alt="Read the Forbes feature" src="https://img.shields.io/badge/Read%20the%20Forbes%20feature-24292F?style=flat" /></a></td>
   </tr>
 </table>
 
