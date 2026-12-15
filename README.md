@@ -31,9 +31,11 @@ That experience changed how I think about AI reliability: recognizing a problem 
 
 I design architectures, orchestrate implementation with AI agents, and use tests, evals, and engineering review to validate behavior. I'm interested in making those systems simpler, more reliable, and genuinely useful to the people working with them.
 
-### Beyond AI
+### My background
 
-I've rolled out a logistics platform across stores in Mexico, worked on enterprise messaging APIs in France, and founded an AI startup in pet care. I bring product judgment and a systems mindset to the engineering problems I work on.
+I've spent over seven years building technology products across different industries, from logistics platforms to enterprise B2B SaaS and AI-powered products.
+
+I work at the intersection of product strategy, systems architecture, and engineering. I care as much about solving the right problem as I do about how we build the solution.
 
 [LinkedIn](https://linkedin.com/in/sofia-padron-valdez) · [Email](mailto:sofia@spvtechnology.com)
 
