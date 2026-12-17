@@ -13,7 +13,7 @@ I build systems that make AI useful, reliable, and accountable in real workflows
   </tr>
   <tr>
     <td width="64" align="center"><img src="assets/logos/xmu.svg" alt="xmu logo" width="48" height="48" /></td>
-    <td><strong>xmu</strong> · <em>In development</em><br>Infrastructure for reliable collaboration between humans and AI agents in software engineering.<br><br><a href="https://xmu.sh"><img alt="Explore xmu" src="https://img.shields.io/badge/Explore%20xmu-254D78?style=flat" /></a></td>
+    <td><strong>xmu</strong> · <em>In development</em><br>xmu turns your engineering workflow into a portable AI team.<br><br><a href="https://xmu.sh"><img alt="Explore xmu" src="https://img.shields.io/badge/Explore%20xmu-254D78?style=flat" /></a></td>
   </tr>
   <tr>
     <td width="64" align="center"><img src="assets/logos/holipet-rounded.svg" alt="HoliPet logo" width="48" height="48" /></td>
