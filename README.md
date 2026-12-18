@@ -13,15 +13,7 @@ I build systems that make AI useful, reliable, and accountable in real workflows
   </tr>
   <tr>
     <td width="64" align="center"><img src="assets/logos/xmu.svg" alt="xmu logo" width="48" height="48" /></td>
-    <td><strong>xmu</strong> · <em>v0.5.0 on OpenCode</em><br>xmu turns your engineering workflow into a portable AI team.
-      <details>
-        <summary>How xmu works</summary>
-        <p>You talk to Lio, who delegates work to 11 specialists across product, architecture, development, QA, and review. You can choose a different model for each agent.</p>
-        <p>The team remembers decisions across sessions. Agents propose lessons, and you decide which ones become part of the team’s memory. The six agents that work on GitHub each have their own GitHub App, so you can see who did what.</p>
-        <p>My goal is to let you switch models, providers, or coding tools without losing your team’s skills, standards, or experience.</p>
-        <p>I shipped v0.5.0 for OpenCode in December 2026. I plan to open-source xmu in January 2027.</p>
-      </details>
-      <a href="https://xmu.sh"><img alt="Explore xmu" src="https://img.shields.io/badge/Explore%20xmu-254D78?style=flat" /></a></td>
+    <td><strong>xmu</strong> · <em>v0.5.0</em><br>xmu turns your engineering workflow into a portable agentic harness that learns how you work and moves with you across models, providers, and coding agents.<br><br><a href="https://xmu.sh"><img alt="Explore xmu" src="https://img.shields.io/badge/Explore%20xmu-254D78?style=flat" /></a></td>
   </tr>
   <tr>
     <td width="64" align="center"><img src="assets/logos/holipet-rounded.svg" alt="HoliPet logo" width="48" height="48" /></td>
